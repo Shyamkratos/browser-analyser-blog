@@ -4,6 +4,11 @@
 venv/
 env/
 
+# Generated output (run ./run.sh scrape to regenerate)
+output/*.json
+output/*.csv
+!output/.gitkeep
+
 # Data (keep structure, ignore contents)
 data/raw/scraped-content/*
 data/raw/extension-mentions/*
