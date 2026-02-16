@@ -1,0 +1,107 @@
+# Comprehensive cybersecurity conference sources – one URL per line.
+# Scraper loads this file (and conference_sources.txt). Lines starting with # are ignored.
+# Tiers from: COMPREHENSIVE CYBERSECURITY CONFERENCE SOURCES LIST
+
+# ========== TIER 1: PRIMARY AGGREGATORS ==========
+https://infosec-conferences.com/
+https://sec-deadlines.github.io/
+https://github.com/cryptax/confsec
+http://www.wikicfp.com/cfp/
+https://redcanary.com/blog/tag/cfp/
+https://cfp.hex.dance/
+https://xiaoguang.wang/syssec-deadlines/
+
+# ========== TIER 2: ASIA-PACIFIC ==========
+https://nullcon.net/
+https://cybersec-asia.net/
+https://www.blackhat.com/asia/
+https://conference.hitb.org/
+https://c0c0n.org/
+https://www.bsidesmumbai.in/
+https://www.rootcon.org/
+http://powerofcommunity.net/
+https://hitcon.org/
+https://codeblue.jp/
+https://www.govware.sg/
+https://github.com/Infosec-Community/APAC-Conferences
+https://cybersecurity88.com/conferences/
+https://www.interop.jp/
+
+# ========== TIER 2: EUROPE ==========
+https://www.enisa.europa.eu/events
+https://hack.lu/
+https://events.ccc.de/
+https://owasp.org/events/
+https://www.infosecurityeurope.com/
+https://www.troopers.de/
+https://www.sstic.org/
+https://www.botconf.eu/
+https://www.swisscyberstorm.com/
+https://lehack.org/
+https://44con.com/
+https://www.securitybsides.org.uk/
+https://www.phdays.com/
+https://www.sec-it.de/
+https://www.it-sa.de/
+
+# ========== TIER 3: ORGANIZATIONAL / INSTITUTIONAL ==========
+https://www.isc2.org/events
+https://www.sans.org/cyber-security-training-events/
+https://openssf.org/events/
+https://www.isc2.org/Events/Secure-Summit
+https://www.first.org/events/
+https://www.usenix.org/conferences
+https://www.sigsac.org/ccs.html
+https://www.ieee-security.org/
+https://www.ndss-symposium.org/
+https://events.linuxfoundation.org/
+https://cloudsecurityalliance.org/events/
+https://www.isaca.org/conferences-events
+
+# ========== TIER 4: COMMERCIAL AGGREGATORS ==========
+https://fintechlabs.com/cybersecurity-conferences/
+https://www.gartner.com/en/conferences
+https://www.splunk.com/en_us/about-splunk/events.html
+https://www.darkreading.com/events.asp
+https://www.csoonline.com/article/569756/top-cybersecurity-conferences.html
+https://cyberint.com/blog/cybersecurity-events/
+https://www.eventbrite.com/d/online/cybersecurity/
+https://10times.com/cyber-security
+https://www.allconferences.com/
+
+# ========== TIER 5: SPECIALIZED (GitHub / deadline sites) ==========
+https://aideadlin.es/
+https://cryptodeadlin.es/
+https://privacydeadlines.github.io/
+https://github.com/sbilly/awesome-security
+https://github.com/cromulencellc/security-conferences
+
+# ========== TIER 6: MAJOR GLOBAL CONFERENCES ==========
+https://defcon.org/
+https://www.blackhat.com/us/
+https://www.rsaconference.com/
+https://bsides.org/
+https://www.shmoocon.org/
+https://cansecwest.com/
+https://recon.cx/
+https://www.offensivecon.org/
+https://hardwear.io/
+https://www.ekoparty.org/
+
+# ========== TIER 8: DEV.EVENTS / MEETUP ==========
+https://dev.events/security
+https://www.meetup.com/topics/cybersecurity/
+
+# ========== CLOUD / DEVSEC / ICS / PRIVACY ==========
+https://www.devseccon.com/
+https://www.s4events.com/
+https://www.icscybersecurityconference.com/
+https://iapp.org/
+https://petsymposium.org/
+
+# RSS / discovery (reference; scraper may not parse RSS – add as needed):
+# https://www.csoonline.com/feed/
+# https://www.darkreading.com/rss.xml
+# https://threatpost.com/feed/
+# https://www.securityweek.com/feed/
+# https://krebsonsecurity.com/feed/

@@ -1,0 +1,128 @@
+[
+  {
+    "source_name": "Infosec-Conferences.com",
+    "scrape_time": "2026-02-16T18:42:51.010761",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "sec-deadlines",
+    "scrape_time": "2026-02-16T18:42:53.499698",
+    "conferences_found": 139,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "Cryptax/confsec",
+    "scrape_time": "2026-02-16T18:42:55.867851",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "WikiCFP",
+    "scrape_time": "2026-02-16T18:43:03.888213",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "Dev.Events Security",
+    "scrape_time": "2026-02-16T18:43:07.021945",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "RSA Conference",
+    "scrape_time": "2026-02-16T18:43:09.459509",
+    "conferences_found": 0,
+    "status": "error",
+    "error_msg": "Failed to fetch"
+  },
+  {
+    "source_name": "Cybersecurity Dive",
+    "scrape_time": "2026-02-16T18:43:11.717035",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "Journeybee",
+    "scrape_time": "2026-02-16T18:43:13.900994",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "SecurityWeek Events",
+    "scrape_time": "2026-02-16T18:43:16.334054",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "DEF CON",
+    "scrape_time": "2026-02-16T18:43:20.039359",
+    "conferences_found": 1,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "FIRST Events",
+    "scrape_time": "2026-02-16T18:43:22.207377",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "SANS Events",
+    "scrape_time": "2026-02-16T18:43:27.514560",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "ENISA Events",
+    "scrape_time": "2026-02-16T18:43:30.305800",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "ISC2 Events",
+    "scrape_time": "2026-02-16T18:43:33.496269",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "OpenSSF Events",
+    "scrape_time": "2026-02-16T18:43:35.745212",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "ISACA Events",
+    "scrape_time": "2026-02-16T18:43:38.721977",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  },
+  {
+    "source_name": "Privacy Deadlines",
+    "scrape_time": "2026-02-16T18:43:47.700279",
+    "conferences_found": 0,
+    "status": "error",
+    "error_msg": "HTTP 404"
+  },
+  {
+    "source_name": "BSides Official",
+    "scrape_time": "2026-02-16T18:43:51.751681",
+    "conferences_found": 0,
+    "status": "success",
+    "error_msg": null
+  }
+]

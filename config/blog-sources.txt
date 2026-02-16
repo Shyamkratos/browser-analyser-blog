@@ -1,0 +1,16 @@
+# Initial list of blog URLs for malicious extension discovery
+# One URL per line. Uncomment or add specific article URLs below.
+
+# Security research sources (uncomment one or add a full article URL)
+# https://layerxsecurity.com/blog/
+# https://www.kaspersky.com/blog/
+# https://www.ox.security/blog/
+# https://www.malwarebytes.com/blog/
+# https://www.bleepingcomputer.com/
+# https://thehackernews.com/
+# https://krebsonsecurity.com/
+# https://duo.com/blog/
+# https://palant.info/
+
+# Example: add a full blog post URL (not just the blog root) for best results, e.g.:
+# https://thehackernews.com/2024/01/some-malicious-chrome-extensions-post.html

@@ -1,0 +1,4 @@
+# AI agent config for extraction
+model: claude-sonnet-4-20250514
+max_tokens: 8192
+prompt_path: /app/config/ai-extraction-prompt.txt

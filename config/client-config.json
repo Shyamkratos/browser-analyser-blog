@@ -1,0 +1,12 @@
+{
+  "workspaces": [
+    {
+      "client_id": "example_customer_id",
+      "name": "Example Organization",
+      "chrome_management_customer_id": null,
+      "enabled": false,
+      "notify_emails": []
+    }
+  ],
+  "default_notification_webhook": null
+}

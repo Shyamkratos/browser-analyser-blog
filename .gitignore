@@ -1,0 +1,45 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Data (keep structure, ignore contents)
+data/raw/scraped-content/*
+data/raw/extension-mentions/*
+data/processed/*.json
+data/reports/**/*.json
+data/reports/**/*.jsonl
+data/cache/*
+!data/raw/blog-urls.txt
+
+# Hexacorn DB (large file)
+data/hexacorn/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Secrets
+*.pem
+credentials.json
+*-credentials.json
+
+# OS
+.DS_Store
+Thumbs.db

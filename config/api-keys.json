@@ -1,0 +1,10 @@
+{
+  "_comment": "Store actual keys in environment variables; this file documents required keys",
+  "crxcavator": "CRXCAVATOR_API_KEY",
+  "anthropic": "ANTHROPIC_API_KEY",
+  "openai": "OPENAI_API_KEY",
+  "algolia_app_id": "ALGOLIA_APP_ID",
+  "algolia_api_key": "ALGOLIA_API_KEY",
+  "google_credentials_path": "GOOGLE_CREDENTIALS_PATH",
+  "google_cloud_project": "GOOGLE_CLOUD_PROJECT"
+}

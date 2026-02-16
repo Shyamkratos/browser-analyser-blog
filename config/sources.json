@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {"name": "Infosec-Conferences.com", "enabled": true},
+    {"name": "sec-deadlines", "enabled": true},
+    {"name": "Cryptax/confsec", "enabled": true},
+    {"name": "WikiCFP", "enabled": true},
+    {"name": "Dev.Events Security", "enabled": true},
+    {"name": "RSA Conference", "enabled": true},
+    {"name": "Cybersecurity Dive", "enabled": true},
+    {"name": "Journeybee", "enabled": true},
+    {"name": "SecurityWeek Events", "enabled": true},
+    {"name": "DEF CON", "enabled": true},
+    {"name": "FIRST Events", "enabled": true},
+    {"name": "SANS Events", "enabled": true},
+    {"name": "ENISA Events", "enabled": true},
+    {"name": "ISC2 Events", "enabled": true},
+    {"name": "OpenSSF Events", "enabled": true},
+    {"name": "ISACA Events", "enabled": true},
+    {"name": "Red Canary CFP", "enabled": true},
+    {"name": "Privacy Deadlines", "enabled": true},
+    {"name": "BSides Official", "enabled": true}
+  ]
+}

@@ -1,0 +1,31 @@
+# Development Docker Compose - run from project root: docker-compose -f docker/docker-compose.yml up
+version: "3.9"
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/ai-agent/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - LOG_LEVEL=INFO
+      - PYTHONPATH=/app
+    volumes:
+      - ../config:/app/config
+      - ../data:/app/data
+    env_file:
+      - ../.env
+  # Optional: Redis for caching
+  # redis:
+  #   image: redis:7-alpine
+  #   ports:
+  #     - "6379:6379"
+  # Optional: PostgreSQL
+  # postgres:
+  #   image: postgres:15-alpine
+  #   environment:
+  #     POSTGRES_USER: postgres
+  #     POSTGRES_PASSWORD: postgres
+  #     POSTGRES_DB: malicious_ext
+  #   ports:
+  #     - "5432:5432"

@@ -1,0 +1,29 @@
+# Core
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+
+# HTTP
+httpx>=0.26.0
+requests>=2.28.0
+beautifulsoup4>=4.12.0
+
+# UI
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Optional: AI extraction
+anthropic>=0.18.0
+openai>=1.12.0
+
+# Optional: Algolia
+algoliasearch>=3.0.0
+
+# Optional: Google Chrome Management API
+google-auth>=2.27.0
+google-api-python-client>=2.111.0
+
+# Dev / test
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.12.0
